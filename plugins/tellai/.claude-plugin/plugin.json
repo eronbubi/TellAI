@@ -1,0 +1,8 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "tellai",
+  "version": "1.0.0",
+  "description": "/tellai turns the current project and session into a hand-off prompt for another AI.",
+  "author": { "name": "girgi" },
+  "keywords": ["handoff", "prompt", "context", "continue"]
+}

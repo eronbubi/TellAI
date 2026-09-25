@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "tellai-local",
+  "description": "Local marketplace hosting the tellai plugin",
+  "owner": { "name": "girgi" },
+  "plugins": [
+    {
+      "name": "tellai",
+      "description": "/tellai turns the current project and session into a hand-off prompt for another AI.",
+      "category": "productivity",
+      "author": { "name": "girgi" },
+      "source": "./plugins/tellai"
+    }
+  ]
+}
