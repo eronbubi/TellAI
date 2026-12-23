@@ -4,7 +4,7 @@ Claude Code plugin `tellai`: `/tellai [target AI / language / focus]` generates 
 
 ## Install
 
-    /plugin marketplace add C:\Users\girgi\Desktop\ClaudeCodePluginsCoding\tellai-marketplace
+    /plugin marketplace add eronbubi/TellAI
     /plugin install tellai@tellai-local
 
 ## License
